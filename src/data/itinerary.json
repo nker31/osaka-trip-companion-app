@@ -1,0 +1,112 @@
+{
+  "tripName": "Osaka Trip 2026",
+  "flights": {
+    "departure": {
+      "date": "2026-04-30",
+      "airline": "Peach Aviation",
+      "flightNumber": "MM092",
+      "from": "BKK (01:15 AM)",
+      "to": "KIX (09:20 AM)"
+    },
+    "return": {
+      "date": "2026-05-05",
+      "airline": "Thai Vietjet",
+      "flightNumber": "VZ821",
+      "from": "KIX (08:55 AM)",
+      "to": "BKK (01:00 PM)"
+    }
+  },
+  "hotel": {
+    "name": "Bracket Hotel Hommachi",
+    "address": "4-5-18 Minamihonmachi, Chuo Ward, Osaka, 541-0054, Japan",
+    "addressJapanese": "〒541-0054 大阪府大阪市中央区南本町４丁目５−１８",
+    "notes": "Stay for the entire trip"
+  },
+  "passes": [],
+  "itinerary": [
+    {
+      "day": 1,
+      "date": "2026-04-30",
+      "title": "Arrival & Shinsaibashi Explore",
+      "focus": "Rinku Outlet, Hotel Check-in, Salon, and Evening Vibe.",
+      "items": [
+        { "time": "09:20 AM", "activity": "Arrive at KIX", "type": "transit", "location": "Kansai International Airport" },
+        { "time": "10:30 AM", "activity": "Train to Rinku Town Station", "type": "transit", "location": "Rinku-Town Station" },
+        { "time": "10:30 AM - 01:30 PM", "activity": "Shopping at Rinku Premium Outlets + Lunch", "type": "shopping", "location": "Rinku Premium Outlets" },
+        { "time": "01:30 PM - 02:45 PM", "activity": "Nankai Line to Namba -> Midosuji Line to Hommachi", "type": "transit", "location": "Hommachi Station" },
+        { "time": "03:00 PM", "activity": "Check-in at Bracket Hotel Hommachi", "type": "hotel", "location": "Bracket Hotel Hommachi" },
+        { "time": "03:30 PM - 05:00 PM", "activity": "TCG Hunt south toward Shinsaibashi", "type": "shopping", "location": "Shinsaibashi" },
+        { "time": "05:00 PM - 06:00 PM", "activity": "Gf's Salon appointment at Lim", "type": "other", "location": "LIM Shinsaibashi" },
+        { "time": "06:00 PM+", "activity": "Meet up -> Dotonbori for dinner", "type": "food", "location": "Dotonbori Glico Sign" }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2026-05-01",
+      "title": "Kobe Port City Day Trip",
+      "focus": "Port Vibes, Value Kobe Beef, and Coastal Walk.",
+      "items": [
+        { "time": "09:30 AM", "activity": "Arrive at Kobe-Sannomiya", "type": "transit", "location": "Kobe-Sannomiya Station" },
+        { "time": "10:00 AM", "activity": "Ikuta Shrine", "type": "culture", "location": "Ikuta Shrine" },
+        { "time": "11:00 AM", "activity": "Kobe Beef Lunch (Steakland/Ishida)", "type": "food", "location": "Steakland Kobe" },
+        { "time": "01:00 PM", "activity": "Nankinmachi (Chinatown)", "type": "food", "location": "Nankinmachi" },
+        { "time": "02:00 PM - 05:00 PM", "activity": "The Port Walk (Meriken Park, BE KOBE, Harborland)", "type": "culture", "location": "Meriken Park" },
+        { "time": "06:00 PM", "activity": "Night views of illuminated harbor", "type": "culture", "location": "Kobe Harborland" },
+        { "time": "07:00 PM", "activity": "Return to Osaka", "type": "transit", "location": "Hommachi Station" }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2026-05-02",
+      "title": "Kyoto 'Quick Strike' & Umeda Evening",
+      "focus": "Kyoto Icons + Unagi Lunch + Umeda Sunset.",
+      "items": [
+        { "time": "07:30 AM", "activity": "Fushimi Inari (The Red Gates)", "type": "culture", "location": "Fushimi Inari Taisha" },
+        { "time": "09:30 AM", "activity": "Kiyomizu-dera (The Wooden Temple)", "type": "culture", "location": "Kiyomizu-dera" },
+        { "time": "11:00 AM", "activity": "Pokemon Center Kyoto", "type": "shopping", "location": "Pokemon Center Kyoto" },
+        { "time": "01:30 PM", "activity": "Hankyu Line to Osaka-Umeda", "type": "transit", "location": "Osaka-Umeda Station" },
+        { "time": "02:30 PM", "activity": "Late Lunch: Unagi Kushiyaki Izumo", "type": "food", "location": "LUCUA Osaka" },
+        { "time": "04:00 PM", "activity": "Pokemon Center Osaka (TCG Check)", "type": "shopping", "location": "Pokemon Center Osaka" },
+        { "time": "05:30 PM", "activity": "Umeda Sky Building (Sunset)", "type": "culture", "location": "Umeda Sky Building" }
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2026-05-03",
+      "title": "Osaka Metro Pass Day 1",
+      "focus": "History, Bay Area, and Neon River Cruise.",
+      "items": [
+        { "time": "09:30 AM", "activity": "Osaka Castle Park", "type": "culture", "location": "Osaka Castle" },
+        { "time": "11:30 AM", "activity": "Lunch (JO-TERRACE/Matsuya)", "type": "food", "location": "JO-TERRACE OSAKA" },
+        { "time": "01:00 PM", "activity": "Santa Maria Day Cruise", "type": "culture", "location": "Santa Maria Cruise Terminal" },
+        { "time": "02:00 PM", "activity": "Tempozan Marketplace", "type": "shopping", "location": "Tempozan Marketplace" },
+        { "time": "04:00 PM", "activity": "Return to Namba / TCG Hunt", "type": "shopping", "location": "Namba Station" },
+        { "time": "07:30 PM", "activity": "Wonder Cruise (Dotonbori)", "type": "culture", "location": "Dotonbori Wonder Cruise" }
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2026-05-04",
+      "title": "Osaka Metro Pass Day 2",
+      "focus": "Nature, TCG Hunt, and Quality Shopping.",
+      "items": [
+        { "time": "09:30 AM", "activity": "Tsurumi Ryokuchi Park (Windmill)", "type": "culture", "location": "Tsurumi Ryokuchi Park" },
+        { "time": "12:00 PM", "activity": "Lunch in Namba/Shinsaibashi", "type": "food", "location": "Shinsaibashi" },
+        { "time": "01:30 PM - 05:00 PM", "activity": "Den Den Town TCG Hunt", "type": "shopping", "location": "Den Den Town" },
+        { "time": "05:00 PM - 08:30 PM", "activity": "Strategic Final Shopping (Uniqlo, ABC-MART, Drugs)", "type": "shopping", "location": "Shinsaibashi-suji Shopping Street" },
+        { "time": "08:30 PM", "activity": "Final Osaka Feast (Izakaya/Yakiniku)", "type": "food", "location": "Namba" }
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2026-05-05",
+      "title": "Departure",
+      "focus": "Travel back to BKK.",
+      "items": [
+        { "time": "05:45 AM", "activity": "Checkout of Bracket Hotel Hommachi", "type": "hotel", "location": "Bracket Hotel Hommachi" },
+        { "time": "06:00 AM", "activity": "Travel to KIX Airport", "type": "transit", "location": "Kansai International Airport" },
+        { "time": "08:55 AM", "activity": "Flight back to BKK", "type": "transit", "location": "Kansai International Airport" }
+      ]
+    }
+  ]
+}
